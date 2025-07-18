@@ -1,1 +1,1 @@
-개발자 : eafiseemn
+팀원 : eafiseemn
